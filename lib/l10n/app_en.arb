@@ -1,0 +1,35 @@
+{
+    "@@locale": "en",
+    "appTitle": "Heating",
+    "prevRoom": "Previous room",
+    "nextRoom": "Next room",
+    "decrease": "Decrease ",
+    "increase": "Increase ",
+    "settings": "Settings",
+    "settingsTitle": "Settings",
+    "levelLabel": "Level",
+    "rising": "rising",
+    "falling": "falling",
+    "frostProtection": "Frost protection",
+    "language": "Language",
+    "languageGerman": "German",
+    "languageEnglish": "English",
+    "view": "Mode",
+    "viewAccessible": "Accessible",
+    "viewStandard": "Standard",
+    "status": "State",
+    "statusAtHome": "At Home",
+    "statusAway": "Away",
+    "backToMain": "Back to Main Menu",
+    "tapToToggle": "Tap to switch",
+    "disabled": "disabled",
+    "settingsHint": "Double tap to open settings",
+    "announceState": "Room {room}, level {level}, {direction}",
+    "@announceState": {
+      "placeholders": {
+        "room": { "type": "String" },
+        "level": { "type": "String" },
+        "direction": { "type": "String" }
+      }
+    }
+  }
