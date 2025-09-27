@@ -60,7 +60,7 @@ class _MainScreenState extends State<MainScreen> {
     _dialFocusNode = FocusNode(debugLabel: 'dial');
     super.initState();
     VolumeListener.addListener(_onVolumeKey);
-    HeizungssteureungApp.setConsumeVolumeKeys(true);
+    HeizungssteuerungApp.setConsumeVolumeKeys(true);
 
     // Announce once that volume keys adjust the level
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -84,7 +84,7 @@ class _MainScreenState extends State<MainScreen> {
     try {
       VolumeListener.removeListener();
     } catch (_) {}
-    HeizungssteureungApp.setConsumeVolumeKeys(false);
+    HeizungssteuerungApp.setConsumeVolumeKeys(false);
     super.dispose();
   }
 
@@ -570,10 +570,10 @@ class _MainScreenState extends State<MainScreen> {
                                         announce: false, // settings screen will announce
                                         onPressed: () async {
                                           try { VolumeListener.removeListener(); } catch (_) {}
-                                          HeizungssteureungApp.setConsumeVolumeKeys(false);
+                                          HeizungssteuerungApp.setConsumeVolumeKeys(false);
                                           await Navigator.of(context).pushNamed('/settings');
                                           try { VolumeListener.addListener(_onVolumeKey); } catch (_) {}
-                                          HeizungssteureungApp.setConsumeVolumeKeys(true);
+                                          HeizungssteuerungApp.setConsumeVolumeKeys(true);
                                         },
                                       ),
                                     ),

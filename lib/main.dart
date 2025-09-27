@@ -13,12 +13,12 @@ void main() {
   runApp(
     ChangeNotifierProvider(
       create: (_) => AppState(),
-      child: const HeizungssteureungApp(),
+      child: const HeizungssteuerungApp(),
     ),
   );
 }
-class HeizungssteureungApp extends StatelessWidget {
-  const HeizungssteureungApp({super.key});
+class HeizungssteuerungApp extends StatelessWidget {
+  const HeizungssteuerungApp({super.key});
 
   // Platform channel used by Android volume key handling in screens.
   static const MethodChannel _volumeChannel = MethodChannel('app/volume_control');

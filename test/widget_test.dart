@@ -18,7 +18,7 @@ void main() {
     await tester.pumpWidget(
       ChangeNotifierProvider(
         create: (_) => AppState(),
-        child: const HeizungssteureungApp(),
+        child: const HeizungssteuerungApp(),
       ),
     );
 

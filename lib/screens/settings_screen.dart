@@ -22,7 +22,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   void initState() {
     super.initState();
     // Allow system volume keys on this screen
-    HeizungssteureungApp.setConsumeVolumeKeys(false);
+    HeizungssteuerungApp.setConsumeVolumeKeys(false);
 
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
@@ -49,7 +49,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   void dispose() {
     // Re-enable interception on the main screen
-    HeizungssteureungApp.setConsumeVolumeKeys(true);
+    HeizungssteuerungApp.setConsumeVolumeKeys(true);
     super.dispose();
   }
 
