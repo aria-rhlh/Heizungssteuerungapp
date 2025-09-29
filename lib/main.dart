@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations.dart';
-import 'package:heizungssteureungapp/state/app_state.dart';
+import 'l10n/app_localizations.dart';
+import 'state/app_state.dart';
 import 'package:provider/provider.dart';
 import 'screens/settings_screen.dart';
 import 'screens/main_screen.dart';

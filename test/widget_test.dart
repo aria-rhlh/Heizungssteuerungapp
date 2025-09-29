@@ -8,8 +8,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:heizungssteureungapp/main.dart';
-import 'package:heizungssteureungapp/state/app_state.dart';
+// ignore: avoid_relative_lib_imports
+import '../lib/main.dart';
+// ignore: avoid_relative_lib_imports
+import '../lib/state/app_state.dart';
 import 'package:provider/provider.dart';
 
 void main() {

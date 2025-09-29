@@ -2,11 +2,11 @@
 // Accessibility: semantics, visible focus, and spoken hints.
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations.dart';
-import 'package:heizungssteureungapp/state/app_state.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations_en.dart';
+import '../l10n/app_localizations.dart';
+import '../state/app_state.dart';
+import '../l10n/app_localizations_en.dart';
 import 'dart:math' as math;
-import 'package:heizungssteureungapp/utils/app_feedback.dart';
+import '../utils/app_feedback.dart';
 import 'package:volume_listener/volume_listener.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';

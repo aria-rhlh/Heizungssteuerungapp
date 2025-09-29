@@ -1,6 +1,6 @@
 
-import 'package:heizungssteureungapp/l10n/app_localizations.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations_en.dart';
+import '../l10n/app_localizations.dart';
+import '../l10n/app_localizations_en.dart';
 import 'package:flutter/material.dart';
 enum DirectionText { steigend, sinkend }
 

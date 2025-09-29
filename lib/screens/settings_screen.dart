@@ -1,10 +1,10 @@
 import 'dart:math' as math; // used for responsive text sizing
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations.dart';
-import 'package:heizungssteureungapp/l10n/app_localizations_en.dart';
+import '../l10n/app_localizations.dart';
+import '../l10n/app_localizations_en.dart';
 import '../state/app_state.dart';
-import 'package:heizungssteureungapp/utils/app_feedback.dart';
+import '../utils/app_feedback.dart';
 import 'package:flutter/semantics.dart';
 import '../main.dart';
 
